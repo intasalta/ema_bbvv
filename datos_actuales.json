@@ -1,0 +1,53 @@
+{
+  "estacion": {
+    "id": "ILASIL1",
+    "nombre": "Bomberos Voluntarios La Silleta - Salta",
+    "ubicacion": "La Silleta, Rosario de Lerma, Salta - Argentina",
+    "barrio": "La Silleta",
+    "pais": "AR",
+    "latitud": -24.88107,
+    "longitud": -65.590025,
+    "elevacion_m": 1513.0,
+    "software": "EasyWeatherPro_V5.1.1",
+    "actualizado_utc": "2026-12-03T19:21:00Z",
+    "actualizado_local": "2026-12-03 16:21:00",
+    "epoch": 1796325660,
+    "estado_qc": -1
+  },
+  "clima_actual": {
+    "temperatura": 13.8,
+    "sensacion_termica": 13.8,
+    "indice_calor": 13.8,
+    "punto_rocio": 13.4,
+    "humedad": 97.0,
+    "presion": 1037.1,
+    "presion_relativa": 1037.1,
+    "presion_absoluta": 864.1,
+    "viento_velocidad": 2.2,
+    "viento_rafaga": 5.4,
+    "viento_direccion_grados": 108,
+    "viento_direccion_cardinal": "ESE",
+    "lluvia_tasa": 0.0,
+    "lluvia_hoy": 0.51,
+    "radiacion_solar": 67.9,
+    "uv": 0.0
+  },
+  "extremos_hoy": {
+    "temperatura_max": 15.9,
+    "temperatura_min": 13.7,
+    "temperatura_media": 15.0,
+    "humedad_max": 97.4,
+    "humedad_min": 87.1,
+    "presion_max": 1040.8,
+    "presion_min": 1037.1,
+    "presion_rel_max": 1040.8,
+    "presion_rel_min": 1037.1,
+    "presion_abs_max": 867.2,
+    "presion_abs_min": 864.1,
+    "viento_maximo": 8.6,
+    "rafaga_maxima": 13.0,
+    "rafaga_direccion_grados": 101,
+    "rafaga_direccion_cardinal": "E",
+    "lluvia_total": 0.51
+  }
+}
