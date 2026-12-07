@@ -34,8 +34,8 @@
   },
   "extremos_hoy": {
     "temperatura_max": 27.5,
-    "temperatura_min": 21.3,
-    "temperatura_media": 21.4,
+    "temperatura_min": 21.4,
+    "temperatura_media": 21.6,
     "humedad_max": 90.0,
     "humedad_min": 51.0,
     "presion_max": 1030.2,
@@ -45,9 +45,9 @@
     "presion_abs_max": 858.4,
     "presion_abs_min": 855.7,
     "viento_maximo": 11.5,
-    "rafaga_maxima": 14.8,
-    "rafaga_direccion_grados": 97,
-    "rafaga_direccion_cardinal": "E",
+    "rafaga_maxima": 18.4,
+    "rafaga_direccion_grados": 108,
+    "rafaga_direccion_cardinal": "ESE",
     "lluvia_total": 0.0
   }
 }
