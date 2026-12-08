@@ -9,9 +9,9 @@
     "longitud": -65.590025,
     "elevacion_m": 1513.0,
     "software": "EasyWeatherPro_V5.1.1",
-    "actualizado_utc": "2026-12-08T03:00:59Z",
-    "actualizado_local": "2026-12-08 00:00:59",
-    "epoch": 1796698859,
+    "actualizado_utc": "2026-12-08T03:02:08Z",
+    "actualizado_local": "2026-12-08 00:02:08",
+    "epoch": 1796698928,
     "estado_qc": -1
   },
   "clima_actual": {
@@ -23,17 +23,17 @@
     "presion": 1028.9,
     "presion_relativa": 1028.9,
     "presion_absoluta": 857.3,
-    "viento_velocidad": 3.6,
-    "viento_rafaga": 5.4,
-    "viento_direccion_grados": 125,
-    "viento_direccion_cardinal": "SE",
+    "viento_velocidad": 0.4,
+    "viento_rafaga": 3.6,
+    "viento_direccion_grados": 157,
+    "viento_direccion_cardinal": "SSE",
     "lluvia_tasa": 0.0,
     "lluvia_hoy": 0.0,
     "radiacion_solar": 0.0,
     "uv": 0.0
   },
   "extremos_hoy": {
-    "temperatura_max": 20.2,
+    "temperatura_max": 20.3,
     "temperatura_min": 20.2,
     "temperatura_media": 20.2,
     "humedad_max": 76.0,
@@ -44,10 +44,10 @@
     "presion_rel_min": 1028.9,
     "presion_abs_max": 857.3,
     "presion_abs_min": 857.3,
-    "viento_maximo": 0.0,
+    "viento_maximo": 4.0,
     "rafaga_maxima": 5.4,
-    "rafaga_direccion_grados": 125,
-    "rafaga_direccion_cardinal": "SE",
+    "rafaga_direccion_grados": 249,
+    "rafaga_direccion_cardinal": "WSW",
     "lluvia_total": 0.0
   }
 }
