@@ -7709,7 +7709,7 @@
     "winddirAvg": 256,
     "humidityHigh": 44.0,
     "humidityLow": 38.0,
-    "humidityAvg": 41.5,
+    "humidityAvg": 41.6,
     "qcStatus": -1,
     "metric": {
       "tempHigh": 32.9,
@@ -7717,7 +7717,7 @@
       "tempAvg": 32.9,
       "windspeedHigh": 5.8,
       "windspeedLow": 0.0,
-      "windspeedAvg": 2.0,
+      "windspeedAvg": 1.9,
       "windgustHigh": 7.2,
       "windgustLow": 5.4,
       "windgustAvg": 7.2,
