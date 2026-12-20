@@ -8426,5 +8426,48 @@
       "pressureAbs": 858.0,
       "pressureRel": 1029.8
     }
+  },
+  {
+    "stationID": "ILASIL1",
+    "tz": "America/Argentina/Salta",
+    "obsTimeUtc": "2026-12-20T19:24:48Z",
+    "obsTimeLocal": "2026-12-20 16:24:48",
+    "epoch": 1797794688,
+    "lat": -24.881021,
+    "lon": -65.589928,
+    "solarRadiationHigh": 269.9,
+    "uvHigh": 2.0,
+    "winddirAvg": 121,
+    "humidityHigh": 54.0,
+    "humidityLow": 51.0,
+    "humidityAvg": 52.6,
+    "qcStatus": -1,
+    "metric": {
+      "tempHigh": 30.7,
+      "tempLow": 30.4,
+      "tempAvg": 30.5,
+      "windspeedHigh": 4.0,
+      "windspeedLow": 0.0,
+      "windspeedAvg": 1.2,
+      "windgustHigh": 5.4,
+      "windgustLow": 1.8,
+      "windgustAvg": 3.7,
+      "dewptHigh": 20.1,
+      "dewptLow": 19.3,
+      "dewptAvg": 19.8,
+      "windchillHigh": 30.7,
+      "windchillLow": 30.4,
+      "windchillAvg": 30.5,
+      "heatindexHigh": 32.7,
+      "heatindexLow": 32.0,
+      "heatindexAvg": 32.3,
+      "pressureMax": 858.21,
+      "pressureMin": 857.81,
+      "pressureTrend": -2.68,
+      "precipRate": 0.0,
+      "precipTotal": 0.0,
+      "pressureAbs": 857.8,
+      "pressureRel": 1029.5
+    }
   }
 ]
