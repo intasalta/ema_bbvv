@@ -9,9 +9,9 @@
     "longitud": -65.590025,
     "elevacion_m": 1513.0,
     "software": "EasyWeatherPro_V5.1.1",
-    "actualizado_utc": "2026-12-25T19:50:21Z",
-    "actualizado_local": "2026-12-25 16:50:21",
-    "epoch": 1798228221,
+    "actualizado_utc": "2026-12-25T20:00:57Z",
+    "actualizado_local": "2026-12-25 17:00:57",
+    "epoch": 1798228857,
     "estado_qc": -1
   },
   "clima_actual": {
@@ -20,17 +20,17 @@
     "indice_calor": 37.9,
     "punto_rocio": 22.1,
     "humedad": 51.0,
-    "presion": 1018.7,
-    "presion_relativa": 1018.7,
-    "presion_absoluta": 848.8,
-    "viento_velocidad": 10.1,
-    "viento_rafaga": 14.8,
-    "viento_direccion_grados": 97,
+    "presion": 1018.6,
+    "presion_relativa": 1018.6,
+    "presion_absoluta": 848.7,
+    "viento_velocidad": 6.5,
+    "viento_rafaga": 11.2,
+    "viento_direccion_grados": 93,
     "viento_direccion_cardinal": "E",
     "lluvia_tasa": 0.0,
     "lluvia_hoy": 0.0,
-    "radiacion_solar": 620.5,
-    "uv": 6.0
+    "radiacion_solar": 567.4,
+    "uv": 5.0
   },
   "extremos_hoy": {
     "temperatura_max": 33.6,
