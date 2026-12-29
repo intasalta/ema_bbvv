@@ -5455,17 +5455,17 @@
   {
     "stationID": "ILASIL1",
     "tz": "America/Argentina/Salta",
-    "obsTimeUtc": "2026-12-29T04:29:53Z",
-    "obsTimeLocal": "2026-12-29 01:29:53",
-    "epoch": 1798518593,
+    "obsTimeUtc": "2026-12-29T04:40:05Z",
+    "obsTimeLocal": "2026-12-29 01:40:05",
+    "epoch": 1798519205,
     "lat": -24.881021,
     "lon": -65.589928,
     "solarRadiationHigh": 0.0,
     "uvHigh": 0.0,
-    "winddirAvg": 178,
+    "winddirAvg": 177,
     "humidityHigh": 85.0,
-    "humidityLow": 84.0,
-    "humidityAvg": 84.6,
+    "humidityLow": 83.0,
+    "humidityAvg": 84.4,
     "qcStatus": -1,
     "metric": {
       "tempHigh": 17.6,
@@ -5488,7 +5488,7 @@
       "heatindexAvg": 17.5,
       "pressureMax": 858.11,
       "pressureMin": 857.5,
-      "pressureTrend": -0.61,
+      "pressureTrend": -0.46,
       "precipRate": 0.0,
       "precipTotal": 0.0
     }
