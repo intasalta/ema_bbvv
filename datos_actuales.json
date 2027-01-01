@@ -9,31 +9,31 @@
     "longitud": -65.590025,
     "elevacion_m": 1513.0,
     "software": "EasyWeatherPro_V5.1.1",
-    "actualizado_utc": "2027-01-01T16:10:24Z",
-    "actualizado_local": "2027-01-01 13:10:24",
-    "epoch": 1798819824,
+    "actualizado_utc": "2027-01-01T16:20:10Z",
+    "actualizado_local": "2027-01-01 13:20:10",
+    "epoch": 1798820410,
     "estado_qc": -1
   },
   "clima_actual": {
-    "temperatura": 18.9,
-    "sensacion_termica": 18.9,
-    "indice_calor": 18.9,
-    "punto_rocio": 17.4,
-    "humedad": 91.0,
+    "temperatura": 18.8,
+    "sensacion_termica": 18.8,
+    "indice_calor": 18.8,
+    "punto_rocio": 17.1,
+    "humedad": 90.0,
     "presion": 1037.8,
     "presion_relativa": 1037.8,
     "presion_absoluta": 864.7,
-    "viento_velocidad": 0.4,
-    "viento_rafaga": 3.6,
-    "viento_direccion_grados": 161,
-    "viento_direccion_cardinal": "SSE",
-    "lluvia_tasa": 0.0,
-    "lluvia_hoy": 0.3,
-    "radiacion_solar": 140.6,
-    "uv": 1.0
+    "viento_velocidad": 2.2,
+    "viento_rafaga": 7.2,
+    "viento_direccion_grados": 242,
+    "viento_direccion_cardinal": "WSW",
+    "lluvia_tasa": 1.19,
+    "lluvia_hoy": 0.51,
+    "radiacion_solar": 263.9,
+    "uv": 2.0
   },
   "extremos_hoy": {
-    "temperatura_max": 18.9,
+    "temperatura_max": 18.8,
     "temperatura_min": 18.6,
     "temperatura_media": 18.7,
     "humedad_max": 90.0,
@@ -48,6 +48,6 @@
     "rafaga_maxima": 13.0,
     "rafaga_direccion_grados": 105,
     "rafaga_direccion_cardinal": "ESE",
-    "lluvia_total": 0.3
+    "lluvia_total": 0.51
   }
 }
