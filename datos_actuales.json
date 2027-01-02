@@ -9,9 +9,9 @@
     "longitud": -65.590025,
     "elevacion_m": 1513.0,
     "software": "EasyWeatherPro_V5.1.1",
-    "actualizado_utc": "2027-01-02T07:30:36Z",
-    "actualizado_local": "2027-01-02 04:30:36",
-    "epoch": 1798875036,
+    "actualizado_utc": "2027-01-02T07:40:32Z",
+    "actualizado_local": "2027-01-02 04:40:32",
+    "epoch": 1798875632,
     "estado_qc": -1
   },
   "clima_actual": {
@@ -33,10 +33,10 @@
     "uv": 0.0
   },
   "extremos_hoy": {
-    "temperatura_max": 17.7,
+    "temperatura_max": 18.1,
     "temperatura_min": 17.4,
-    "temperatura_media": 17.4,
-    "humedad_max": 89.8,
+    "temperatura_media": 17.8,
+    "humedad_max": 91.0,
     "humedad_min": 85.0,
     "presion_max": 1038.6,
     "presion_min": 1035.6,
